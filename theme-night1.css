@@ -1,0 +1,91 @@
+/* ============================================================
+   Night 1 theme — "Ember": the first moment.
+   Warm charcoal, light bursting from one point, a soft bold serif
+   (Fraunces) with Inter for reading text. Ember orange marks the
+   conclusion; gold marks follow-ups and key words.
+   Loaded after deck.css; only overrides.
+   ============================================================ */
+@font-face{ font-family:"Fraunces"; font-style:normal; font-weight:600 800; font-display:block; src:url("assets/fonts/Fraunces-normal-600-800.woff2") format("woff2"); }
+@font-face{ font-family:"Inter"; font-style:normal; font-weight:400 700; font-display:block; src:url("assets/fonts/Inter-normal-400-700.woff2") format("woff2"); }
+
+:root{
+  --paper:#16110d; --card:#211812; --ink:#f7ead8; --ink-soft:#c9b39a; --ink-faint:#8d7862; --rule:#3d2e24;
+  --blue:#ff6a2b; --sun:#ffc46b; --coral:#ff6a2b; --coral-tint:#3a1d10; --pine:#ffc46b; --sky:#2a1f17;
+  --ember:#ff6a2b; --ember2:#ff9a45;
+  --display:"Fraunces", Georgia, serif; --sans:"Inter", "Helvetica Neue", Arial, sans-serif;
+  --card-line:2px solid rgba(255,196,107,.28);
+}
+body{ background:var(--paper); color:var(--ink); }
+.screen:not(.poster){ background:radial-gradient(circle at 50% 125%, #3a2215 0, rgba(22,17,13,0) 55%); }
+
+/* type: serif, sentence case */
+h1.display, h1.ask, .version h3, .triad h3, .side-q, .arg p, .quad > div, .question .n, #menu li .label{
+  font-family:var(--display); text-transform:none; letter-spacing:-.01em; }
+h1.display{ font-weight:800; color:var(--ink); line-height:.98; }
+h1.display.long{ font-size:80px; }
+h1.ask{ font-weight:600; color:var(--ink); font-size:84px; line-height:1.04; max-width:17ch; }
+h1.ask.alt{ color:var(--sun); }
+.hl, h1.ask em, .sub em, .poster .hl, .poster .sub em{ color:var(--sun); }
+.sub{ color:var(--ink-soft); }
+.kicker, .poster .kicker{ background:none; color:var(--sun); padding:0; letter-spacing:.32em; font-size:18px; }
+
+/* posters: the burst of light, low on the left */
+.screen.poster{ background:radial-gradient(circle at 18% 112%, #ffb25e 0, #ff6a2b 7%, #8a2f12 20%, #2a1810 42%, var(--paper) 62%); }
+.screen.poster.close{ background:radial-gradient(circle at 82% 112%, #ffb25e 0, #ff6a2b 7%, #8a2f12 20%, #2a1810 42%, var(--paper) 62%); }
+.sun, .perf{ display:none; }
+.poster h1.display{ color:var(--ink); }
+.poster .sub{ color:var(--ink-soft); }
+.screen.title{ align-items:center; text-align:center; padding-left:112px; }
+.screen.title h1{ font-size:168px; line-height:.95; }
+.screen.title .byline{ color:var(--ink-soft); letter-spacing:.06em; text-transform:none; font-weight:500; font-size:24px; margin-top:40px; }
+.screen.title .kicker{ margin-bottom:0; }
+
+/* cards */
+.point, .version, .card, .question, .arg{ background:rgba(33,24,18,.85); border:var(--card-line); border-radius:18px; }
+.point{ border-left:6px solid var(--ember); color:var(--ink); }
+.point strong{ color:var(--sun); }
+.pin{ background:linear-gradient(90deg, var(--ember), var(--ember2)); color:#1b0f08; }
+.pin strong{ color:#1b0f08; font-weight:800; }
+.version h3{ color:var(--ink); font-weight:700; }
+.version .who{ color:var(--ember); }
+.version .big{ color:var(--ink); }
+.versions .version.ask{ background:rgba(33,24,18,.85); border-color:var(--sun); }
+.versions .version.ask .who{ color:var(--sun); }
+
+.triad > div, .quad > div{ background:rgba(33,24,18,.85); color:var(--ink); border:var(--card-line); }
+.triad > div:nth-child(1), .quad > div:nth-child(1){ background:rgba(33,24,18,.85); border-color:var(--sun); }
+.triad > div:nth-child(2), .quad > div:nth-child(2){ background:rgba(33,24,18,.85); color:var(--ink); border-color:var(--ember); }
+.triad > div:nth-child(3), .quad > div:nth-child(3){ background:linear-gradient(135deg, var(--ember), var(--ember2)); color:#1b0f08; border-color:transparent; }
+.quad > div:nth-child(4){ background:var(--sun); color:#1b0f08; border-color:transparent; }
+.triad h3{ font-weight:700; }
+.triad .tag, .quad > div b{ color:inherit; }
+.quad > div{ font-weight:700; font-size:42px; line-height:1; }
+
+.arg .lbl{ color:var(--sun); }
+.arg p{ font-weight:600; font-size:50px; line-height:1.05; color:var(--ink); }
+.arg.therefore{ background:linear-gradient(90deg, var(--ember), var(--ember2)); border-color:transparent; }
+.arg.therefore .lbl{ color:#3a1a0b; }
+.arg.therefore p{ color:#1b0f08; }
+
+.question .n{ background:var(--ember); color:#1b0f08; font-weight:700; }
+.question p{ color:var(--ink); }
+
+/* pills: random colours from the ember palette */
+.pill.c-blue { background:var(--ember); border-color:var(--ember); color:#1b0f08; }
+.pill.c-coral{ background:#b8431c; border-color:#b8431c; color:#fff; }
+.pill.c-pine { background:#5a3a24; border-color:#5a3a24; color:var(--ink); }
+.pill.c-ink  { background:var(--ink); border-color:var(--ink); color:#1b0f08; }
+.pill.c-sun  { background:var(--sun); border-color:var(--sun); color:#1b0f08; }
+.pill.c-sky  { background:#3a2a1f; border-color:#3a2a1f; color:var(--ink); }
+
+/* chrome */
+.arrow, #menu-btn{ background:var(--card); border-color:rgba(255,196,107,.4); color:var(--ink); }
+#menu-btn span{ background:var(--ink); }
+#dots{ background:rgba(0,0,0,.45); }
+#menu{ background:rgba(22,17,13,.97); }
+.menu-sessions{ border-bottom-color:var(--rule); }
+#menu .hint kbd{ background:var(--card); color:var(--ink); border-color:var(--ink-faint); }
+
+/* the conclusion screen: the premises stay fully readable, just without a filled card */
+.arg.dim{ opacity:1; background:none; border-color:rgba(255,196,107,.22); }
+.arg.dim p{ color:var(--ink); }

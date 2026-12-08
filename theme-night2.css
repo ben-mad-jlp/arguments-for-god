@@ -1,0 +1,103 @@
+/* ============================================================
+   Night 2 theme — modern astronomy.
+   Deep night sky, a few faint stars, hairline orbits, light Sora
+   type. Cyan for follow-ups and accents; gold only for "life"
+   (the dial slivers) and the key word.
+   Loaded after deck.css; only overrides.
+   ============================================================ */
+@font-face{ font-family:"Sora"; font-style:normal; font-weight:300 700; font-display:block; src:url("assets/fonts/Sora-normal-300-700.woff2") format("woff2"); }
+
+:root{
+  --paper:#060914; --card:rgba(16,24,52,.62); --ink:#e9eefc; --ink-soft:#9aa6c7; --ink-faint:#5d6788; --rule:#1d2747;
+  --blue:#8be9ff; --sun:#ffd27a; --coral:#8be9ff; --coral-tint:rgba(139,233,255,.08); --pine:#8be9ff; --sky:#141d3d;
+  --line:rgba(190,210,255,.22);
+  --display:"Sora", "Helvetica Neue", Arial, sans-serif; --sans:"Sora", "Helvetica Neue", Arial, sans-serif;
+  --card-line:1.5px solid var(--line);
+  --stars:
+    radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 27% 72%, #cfe 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 44% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 63% 84%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 22%, #dff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 88% 61%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 90%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 54% 8%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 93% 92%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 35% 95%, #cfe 50%, transparent 51%);
+}
+body{ background:var(--paper); color:var(--ink); }
+.screen{ background:var(--stars), radial-gradient(ellipse 90% 70% at 70% 0%, #0d1533, var(--paper) 70%); }
+
+/* type: light, sentence case */
+h1.display, h1.ask, .version h3, .triad h3, .side-q, .arg p, .quad > div, .question .n, #menu li .label, .dial .name{
+  font-family:var(--display); text-transform:none; }
+h1.display{ font-weight:600; color:var(--ink); letter-spacing:-.015em; line-height:1.02; }
+h1.display.long{ font-size:68px; }
+h1.ask{ font-weight:300; color:var(--ink); font-size:72px; line-height:1.14; max-width:24ch; letter-spacing:-.01em; }
+h1.ask.alt{ color:var(--blue); }
+.hl, h1.ask em, .sub em, .poster .sub em{ color:var(--sun); }
+.sub{ color:var(--ink-soft); font-weight:300; }
+.kicker, .poster .kicker{ background:none; color:var(--blue); padding:0; letter-spacing:.42em; font-weight:400; font-size:18px; }
+
+/* posters: thin orbits, a gold planet on the title */
+.screen.poster{ background:var(--stars), radial-gradient(ellipse 90% 70% at 70% 0%, #0d1533, var(--paper) 70%); }
+.sun, .perf{ display:none; }
+.screen.poster::before, .screen.poster::after{ content:""; position:absolute; border:1.5px solid var(--line); border-radius:50%; pointer-events:none; }
+.screen.poster::before{ width:1500px; height:1500px; right:-760px; top:-520px; }
+.screen.poster::after{ width:1000px; height:1000px; right:-500px; top:-260px; }
+.screen.poster.close::before{ width:1300px; height:1300px; left:-650px; right:auto; top:auto; bottom:-900px; }
+.screen.poster.close::after{ display:none; }
+.screen.title .byline::after{ content:""; position:absolute; width:22px; height:22px; border-radius:50%;
+  background:var(--sun); box-shadow:0 0 24px var(--sun); right:-330px; top:-470px; }
+.screen.title .byline{ position:relative; }
+.poster h1.display{ font-weight:300; color:var(--ink); }
+.poster .sub{ color:var(--ink-soft); }
+.screen.title{ align-items:center; text-align:center; padding-left:112px; }
+.screen.title h1{ font-size:150px; line-height:1; letter-spacing:-.02em; }
+.screen.title .hl{ color:var(--ink); font-weight:700; }
+.screen.poster.close h1.display{ font-weight:700; font-size:120px; }
+.screen.title .byline{ color:var(--ink-soft); letter-spacing:.06em; text-transform:none; font-weight:400; font-size:24px; margin-top:40px; }
+.screen.title .kicker{ margin-bottom:0; }
+
+/* cards: translucent glass with hairlines */
+.point, .version, .card, .question, .arg{ background:var(--card); border:var(--card-line); border-radius:16px; }
+.point{ border-left:3px solid var(--blue); color:var(--ink); font-weight:300; }
+.point strong{ color:var(--blue); font-weight:600; }
+.pin{ background:none; border:1.5px solid var(--sun); color:var(--ink); font-weight:400; }
+.pin strong{ color:var(--sun); font-weight:600; }
+.version h3{ color:var(--ink); font-weight:600; font-size:44px; line-height:1.05; }
+.version .who{ color:var(--blue); }
+.version .big{ color:var(--ink); font-weight:300; }
+.versions .version.ask{ background:var(--card); border-color:var(--sun); }
+.versions .version.ask .who{ color:var(--sun); }
+
+.triad > div, .quad > div{ background:var(--card); color:var(--ink); border:var(--card-line); }
+.triad > div:nth-child(1), .triad > div:nth-child(2){ background:var(--card); color:var(--ink); }
+.triad > div:nth-child(3){ background:var(--card); color:var(--ink); border-color:var(--sun); box-shadow:0 0 36px rgba(255,210,122,.12); }
+.triad > div:nth-child(3) .tag{ color:var(--sun); }
+.triad .tag{ color:var(--blue); opacity:1; }
+.triad h3{ font-weight:600; font-size:46px; line-height:1.05; }
+.triad p{ font-weight:300; }
+
+/* dials: hairline tracks, a glowing gold sliver */
+.dials{ gap:46px; margin-top:80px; }
+.dial{ grid-template-columns:500px 1fr; }
+.dial .name{ font-size:24px; font-weight:400; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft); }
+.dial .track{ height:2px; background:var(--line); border:0; border-radius:0; }
+.dial .track::before, .dial .track::after{ content:""; position:absolute; top:-7px; width:2px; height:16px; background:var(--line); }
+.dial .track::before{ left:0; } .dial .track::after{ right:0; }
+.dial .band{ top:-12px; bottom:auto; height:26px; width:6px; border-radius:3px; background:var(--sun); box-shadow:0 0 18px var(--sun); }
+.dial-note{ margin-top:60px; color:var(--ink-soft); font-weight:300; }
+.dial-note b{ color:var(--sun); font-weight:600; }
+
+.question .n{ background:none; border:1.5px solid var(--blue); color:var(--blue); font-weight:300; }
+.question p{ color:var(--ink); font-weight:300; }
+
+/* chrome */
+.arrow, #menu-btn{ background:rgba(16,24,52,.8); border-color:var(--line); color:var(--ink); }
+#menu-btn span{ background:var(--ink); }
+#dots{ background:rgba(0,0,0,.45); }
+#dots .dot.on{ background:var(--sun); }
+#menu{ background:rgba(6,9,20,.97); }
+.menu-sessions{ border-bottom-color:var(--rule); }
+#menu .hint kbd{ background:var(--sky); color:var(--ink); border-color:var(--ink-faint); }
