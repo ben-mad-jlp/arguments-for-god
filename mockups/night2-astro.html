@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Night 2 — Astronomy</title>
+<link rel="stylesheet" href="frame.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Night 2: modern astronomy. Deep night sky, sparse stars, hairlines, one cool accent and one warm "life" colour. */
+:root{ --sky:#060914; --sky2:#0d1533; --line:rgba(190,210,255,.22); --text:#e9eefc; --soft:#9aa6c7; --cyan:#8be9ff; --gold:#ffd27a; }
+.frame{ font-family:"Sora", sans-serif; color:var(--text);
+  background:
+    radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 27% 72%, #cfe 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 44% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 63% 84%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 22%, #dff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 88% 61%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 90%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 54% 8%, #fff 50%, transparent 51%),
+    radial-gradient(ellipse 90% 70% at 70% 0%, var(--sky2), var(--sky) 70%); }
+.kick{ font-size:20px; letter-spacing:.42em; text-transform:uppercase; color:var(--cyan); font-weight:400; }
+h1.t{ font-weight:300; font-size:150px; line-height:1; letter-spacing:-.02em; margin-top:28px; }
+h1.t b{ font-weight:700; }
+.by{ margin-top:36px; font-size:24px; color:var(--soft); letter-spacing:.06em; }
+.orbit{ position:absolute; border:1.5px solid var(--line); border-radius:50%; }
+.planet{ position:absolute; width:22px; height:22px; border-radius:50%; background:var(--gold); box-shadow:0 0 24px var(--gold); }
+h2.ask{ font-weight:300; font-size:76px; line-height:1.12; max-width:24ch; letter-spacing:-.01em; }
+h2.ask.alt{ color:var(--cyan); font-size:56px; margin-top:48px; }
+h2.head{ font-weight:600; font-size:64px; letter-spacing:-.01em; }
+.dials{ width:1240px; margin-top:70px; display:grid; gap:44px; }
+.dial{ display:grid; grid-template-columns:360px 1fr; align-items:center; gap:40px; }
+.dial span.n{ text-align:right; font-size:26px; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
+.dial .tr{ position:relative; height:2px; background:var(--line); }
+.dial .tr::before, .dial .tr::after{ content:""; position:absolute; top:-7px; width:2px; height:16px; background:var(--line); }
+.dial .tr::before{ left:0 } .dial .tr::after{ right:0 }
+.dial .b{ position:absolute; top:-12px; width:6px; height:26px; border-radius:3px; background:var(--gold); box-shadow:0 0 18px var(--gold); left:var(--at); }
+.note{ margin-top:56px; font-size:22px; color:var(--soft); } .note b{ color:var(--gold); font-weight:600; }
+.take{ font-weight:700; font-size:120px; letter-spacing:-.02em; line-height:1; }
+.take i{ font-style:normal; color:var(--gold); }
+.sub{ margin-top:40px; font-size:28px; color:var(--soft); max-width:36ch; line-height:1.45; font-weight:300; }
+</style></head><body>
+<header class="mock"><h1>Night 2 — Modern astronomy</h1>
+<p>Deep night sky with a few faint stars, thin hairline orbits, light-weight type (Sora). Cool cyan for follow-up questions; warm gold only for the “life” sliver and the key word. Quiet, not busy.</p>
+<nav><a href="index.html">← all mockups</a></nav></header>
+<div class="grid">
+  <div class="cell"><div class="frame">
+    <div class="orbit" style="width:1500px;height:1500px;right:-760px;top:-520px"></div>
+    <div class="orbit" style="width:1000px;height:1000px;right:-500px;top:-260px"></div>
+    <div class="planet" style="right:330px;top:228px"></div>
+    <div class="kick">Night 02</div>
+    <h1 class="t">Who set <b>the dials?</b></h1>
+    <div class="by">The Fine-Tuning Argument</div>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <h2 class="ask">If you could turn the dials of physics, how far could you move them before life becomes impossible?</h2>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <h2 class="head">The Dials</h2>
+    <div class="dials">
+      <div class="dial"><span class="n">Dark energy</span><span class="tr"><span class="b" style="--at:38%"></span></span></div>
+      <div class="dial"><span class="n">Gravity</span><span class="tr"><span class="b" style="--at:61%"></span></span></div>
+      <div class="dial"><span class="n">Strong force</span><span class="tr"><span class="b" style="--at:27%"></span></span></div>
+      <div class="dial"><span class="n">Low-entropy start</span><span class="tr"><span class="b" style="--at:72%"></span></span></div>
+    </div>
+    <div class="note">The <b>gold sliver</b> is where life is possible. Not to scale.</div>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <div class="orbit" style="width:1300px;height:1300px;left:-650px;bottom:-900px"></div>
+    <div class="kick">Takeaway</div>
+    <div class="take" style="margin-top:28px">Precision points<br>to a <i>mind.</i></div>
+    <div class="sub">The setup of the universe is far more expected if it was designed than if it came from chance or necessity.</div>
+  </div></div>
+</div>
+</body></html>

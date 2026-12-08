@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Night 3 — Black, white & red</title>
+<link rel="stylesheet" href="frame.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Night 3: stark black, white and red. Heavy grotesque type, hard rules, a serif for the human voice. */
+:root{ --ink:#0a0a0a; --paper:#ffffff; --red:#e3191b; --grey:#6b6b6b; }
+.frame{ font-family:"Archivo", sans-serif; background:var(--paper); color:var(--ink); }
+.frame.black{ background:var(--ink); color:var(--paper); }
+.kick{ font-weight:800; font-size:20px; letter-spacing:.3em; text-transform:uppercase; color:var(--red); }
+h1.t{ font-weight:900; font-stretch:72%; text-transform:uppercase; font-size:190px; line-height:.86; margin-top:30px; }
+h1.t span{ color:var(--red); }
+.rule{ width:120px; height:10px; background:var(--red); margin-top:44px; }
+.by{ margin-top:28px; font-size:24px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:#bdbdbd; }
+h2.ask{ font-weight:900; font-stretch:75%; text-transform:uppercase; font-size:96px; line-height:.95; max-width:17ch; }
+.quote{ font-family:"Source Serif 4", serif; font-style:italic; font-size:34px; color:var(--grey); margin-top:40px; }
+.cols{ display:grid; grid-template-columns:1fr 1fr; gap:0; width:1240px; border-top:10px solid var(--ink); }
+.col{ padding:40px 48px 0; text-align:left; }
+.col + .col{ border-left:3px solid var(--ink); }
+.col h3{ font-weight:900; font-stretch:75%; text-transform:uppercase; font-size:76px; line-height:.9; }
+.col.wrong h3{ color:var(--red); }
+.col ul{ list-style:none; margin-top:30px; }
+.col li{ font-family:"Source Serif 4", serif; font-size:40px; padding:16px 0; border-bottom:2px solid #e3e3e3; }
+.col.wrong li::before{ content:"✕"; color:var(--red); font-family:"Archivo"; font-weight:800; margin-right:20px; }
+.col.good li::before{ content:"✓"; font-family:"Archivo"; font-weight:800; margin-right:20px; }
+.take{ font-weight:900; font-stretch:72%; text-transform:uppercase; font-size:150px; line-height:.88; }
+.take span{ color:var(--red); }
+.sub{ font-family:"Source Serif 4", serif; font-size:32px; line-height:1.45; color:#cfcfcf; max-width:34ch; margin-top:44px; }
+</style></head><body>
+<header class="mock"><h1>Night 3 — Black, white &amp; red</h1>
+<p>Stark and serious. Heavy condensed capitals (Archivo), a thick red rule, and a serif (Source Serif) for examples and quotes, which reads like a human voice. Title and takeaway are black; content screens are white. Red marks what’s wrong and the key word.</p>
+<nav><a href="index.html">← all mockups</a></nav></header>
+<div class="grid">
+  <div class="cell"><div class="frame black">
+    <div class="kick">Night 03</div>
+    <h1 class="t">Is anything<br><span>really wrong?</span></h1>
+    <div class="rule"></div>
+    <div class="by">The Moral Argument</div>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <h2 class="ask">Is it always wrong, or do most people just dislike it?</h2>
+    <div class="quote">“Torturing a child for fun.”</div>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <div class="cols">
+      <div class="col wrong"><h3>Really wrong?</h3><ul><li>The Holocaust</li><li>Slavery</li><li>Abusing a child</li></ul></div>
+      <div class="col good"><h3>Really good?</h3><ul><li>Kindness</li><li>Courage</li><li>Justice</li></ul></div>
+    </div>
+  </div></div>
+  <div class="cell"><div class="frame black">
+    <div class="kick">Takeaway</div>
+    <div class="take" style="margin-top:30px">Real right &amp; wrong<br><span>point to God.</span></div>
+    <div class="sub">If some things are really right and really wrong, there’s a standard beyond human opinion.</div>
+  </div></div>
+</div>
+</body></html>

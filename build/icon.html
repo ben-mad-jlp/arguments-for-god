@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- The app icon: one mark for the three nights.
+     Night 1: a burst of light (the universe begins). Night 2: an orbit with a
+     gold planet (fine-tuned for life). Night 3: a straight red line (the moral standard).
+     Rendered to build/icon-1024.png by tools/icon.js; edit here and re-run `npm run icon`. -->
+<style>
+html,body{ margin:0; width:1024px; height:1024px; background:transparent; overflow:hidden; }
+/* macOS icon grid: an 824px tile centered on the 1024 canvas */
+.tile{ position:absolute; left:100px; top:100px; width:824px; height:824px; border-radius:185px; overflow:hidden;
+  background:radial-gradient(circle at 50% 44%, #4a2414 0%, #24130d 46%, #120b08 100%); }
+svg{ position:absolute; inset:0; }
+</style></head>
+<body><div class="tile"><svg viewBox="0 0 824 824" width="824" height="824">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#fff6dc"/><stop offset=".18" stop-color="#ffd27a"/>
+    <stop offset=".45" stop-color="#ff7a2b" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffd27a" stop-opacity="0"/><stop offset="1" stop-color="#ffd27a" stop-opacity=".85"/>
+  </linearGradient>
+</defs>
+<!-- stars -->
+<g fill="#fff3d6">
+  <circle cx="132" cy="150" r="4" opacity=".7"/><circle cx="660" cy="128" r="5" opacity=".8"/><circle cx="716" cy="300" r="3" opacity=".6"/>
+  <circle cx="96" cy="390" r="3" opacity=".55"/><circle cx="250" cy="96" r="3" opacity=".5"/><circle cx="560" cy="80" r="3" opacity=".5"/>
+  <circle cx="742" cy="470" r="4" opacity=".55"/><circle cx="170" cy="520" r="3" opacity=".45"/>
+</g>
+<!-- Night 1: burst of light -->
+<g transform="translate(412 360)">
+  <circle r="290" fill="url(#glow)"/>
+  <g fill="url(#ray)">
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(45)"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(90)"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(135)"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(180)"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(225)"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(270)"/>
+    <path d="M-7 -250 L7 -250 L3 -40 L-3 -40Z" transform="rotate(315)"/>
+  </g>
+  <circle r="62" fill="#fff6dc"/>
+  <!-- Night 2: orbit and the gold planet -->
+  <ellipse rx="250" ry="96" fill="none" stroke="#8be9ff" stroke-width="9" transform="rotate(-18)" opacity=".95"/>
+  <g transform="rotate(-18)"><circle cx="212" cy="51" r="34" fill="#ffd27a"/><circle cx="202" cy="42" r="11" fill="#fff3d6" opacity=".7"/></g>
+</g>
+<!-- Night 3: the straight line -->
+<rect x="212" y="650" width="400" height="26" rx="13" fill="#e3191b"/>
+</svg></div></body></html>

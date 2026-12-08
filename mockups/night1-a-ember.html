@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Night 1 — A: Ember</title>
+<link rel="stylesheet" href="frame.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Night 1 A: the first moment. Warm charcoal, light radiating from a single point, a soft bold serif. */
+:root{ --char:#16110d; --ember:#ff6a2b; --gold:#ffc46b; --cream:#f7ead8; --soft:#bfa98f; }
+.frame{ font-family:"Inter", sans-serif; color:var(--cream);
+  background:radial-gradient(circle at 18% 112%, #ffb25e 0, #ff6a2b 7%, #8a2f12 20%, #2a1810 42%, var(--char) 62%); }
+.frame.plain{ background:radial-gradient(circle at 50% 120%, #3a2215 0, var(--char) 55%); }
+.kick{ font-weight:600; font-size:20px; letter-spacing:.32em; text-transform:uppercase; color:var(--gold); }
+h1.t{ font-family:"Fraunces", serif; font-weight:800; font-size:168px; line-height:.95; margin-top:26px; letter-spacing:-.01em; }
+h1.t span{ color:var(--gold); }
+.by{ margin-top:36px; font-size:24px; color:var(--soft); letter-spacing:.06em; }
+h2.ask{ font-family:"Fraunces", serif; font-weight:600; font-size:92px; line-height:1.02; max-width:16ch; }
+.arg{ width:1240px; display:grid; gap:22px; }
+.row{ display:grid; grid-template-columns:220px 1fr; align-items:center; text-align:left; padding:26px 36px;
+  border:2px solid rgba(255,196,107,.35); border-radius:18px; background:rgba(22,17,13,.55); }
+.row .l{ font-size:18px; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:var(--gold); }
+.row p{ font-family:"Fraunces", serif; font-weight:600; font-size:52px; line-height:1.05; }
+.row.so{ background:linear-gradient(90deg, var(--ember), #ff9a45); border-color:transparent; color:#1b0f08; }
+.row.so .l{ color:#3a1a0b; }
+.take{ font-family:"Fraunces", serif; font-weight:800; font-size:140px; line-height:.95; }
+.take span{ color:var(--gold); }
+.sub{ margin-top:40px; font-size:28px; color:var(--soft); max-width:34ch; line-height:1.45; }
+</style></head><body>
+<header class="mock"><h1>Night 1 · Option A — Ember</h1>
+<p>“In the beginning”: warm charcoal with light bursting from a single point low on the screen, like the first moment. A soft, bold serif (Fraunces) feels old and weighty. Ember orange marks the conclusion. Pairs well against Night 2’s cool sky.</p>
+<nav><a href="index.html">← all mockups</a> <a href="night1-b-proof.html">Option B →</a></nav></header>
+<div class="grid">
+  <div class="cell"><div class="frame">
+    <div class="kick">Night 01</div>
+    <h1 class="t">Did the universe<br><span>begin?</span></h1>
+    <div class="by">The Cosmological Argument (Kalam)</div>
+  </div></div>
+  <div class="cell"><div class="frame plain">
+    <h2 class="ask">Has the universe always existed, or did it have a beginning?</h2>
+  </div></div>
+  <div class="cell"><div class="frame plain">
+    <div class="arg">
+      <div class="row"><span class="l">Premise 1</span><p>Whatever begins to exist has a cause.</p></div>
+      <div class="row"><span class="l">Premise 2</span><p>The universe began to exist.</p></div>
+      <div class="row so"><span class="l">Therefore</span><p>The universe has a cause.</p></div>
+    </div>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <div class="kick">Takeaway</div>
+    <div class="take" style="margin-top:28px">The universe<br><span>needs a cause.</span></div>
+    <div class="sub">It began to exist, so it needs a cause outside the universe itself.</div>
+  </div></div>
+</div>
+</body></html>

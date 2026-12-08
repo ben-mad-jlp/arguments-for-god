@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Night 1 — B: Proof</title>
+<link rel="stylesheet" href="frame.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Night 1 B: a logic notebook. Graph paper, ink, one cobalt accent, proof-style labels. */
+:root{ --paper:#f6f4ee; --grid:rgba(40,60,120,.08); --ink:#17181c; --cobalt:#2340ff; --soft:#6a6d78; }
+.frame{ font-family:"IBM Plex Sans", sans-serif; color:var(--ink); background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 2px, transparent 2px), linear-gradient(90deg, var(--grid) 2px, transparent 2px);
+  background-size:48px 48px; }
+.frame.ink{ background-color:#14161c; color:#f2f1ec; background-image:linear-gradient(rgba(255,255,255,.05) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.05) 2px, transparent 2px); }
+.kick{ font-family:"IBM Plex Mono", monospace; font-weight:600; font-size:22px; letter-spacing:.2em; text-transform:uppercase; color:var(--cobalt); }
+.frame.ink .kick{ color:#8c9cff; }
+h1.t{ font-family:"DM Serif Display", serif; font-weight:400; font-size:176px; line-height:.95; margin-top:24px; }
+h1.t span{ font-style:italic; color:var(--cobalt); }
+.frame.ink h1.t span, .frame.ink .take span{ color:#8c9cff; }
+.by{ margin-top:36px; font-family:"IBM Plex Mono", monospace; font-size:24px; color:var(--soft); }
+.frame.ink .by, .frame.ink .sub{ color:#a9abb5; }
+h2.ask{ font-family:"DM Serif Display", serif; font-weight:400; font-size:100px; line-height:1; max-width:15ch; }
+.proof{ width:1180px; text-align:left; border-left:6px solid var(--ink); padding-left:56px; }
+.line{ display:grid; grid-template-columns:120px 1fr; align-items:baseline; padding:24px 0; border-bottom:2px dashed rgba(23,24,28,.18); }
+.line .l{ font-family:"IBM Plex Mono", monospace; font-weight:600; font-size:34px; color:var(--cobalt); }
+.line p{ font-family:"DM Serif Display", serif; font-size:60px; line-height:1.05; }
+.line.so{ border-bottom:none; }
+.line.so p{ color:var(--cobalt); }
+.take{ font-family:"DM Serif Display", serif; font-size:140px; line-height:.98; }
+.take span{ font-style:italic; color:var(--cobalt); }
+.sub{ margin-top:40px; font-family:"IBM Plex Mono", monospace; font-size:24px; line-height:1.6; color:var(--soft); max-width:46ch; }
+</style></head><body>
+<header class="mock"><h1>Night 1 · Option B — Proof</h1>
+<p>A philosopher’s notebook: faint graph paper, ink, and one cobalt accent. Classic serif headlines (DM Serif Display) with typewriter-style labels (IBM Plex Mono); the argument is laid out like a proof, P1 / P2 / ∴. Emphasizes that tonight is about logic.</p>
+<nav><a href="index.html">← all mockups</a> <a href="night1-a-ember.html">← Option A</a></nav></header>
+<div class="grid">
+  <div class="cell"><div class="frame ink">
+    <div class="kick">Night 01</div>
+    <h1 class="t">Did the universe<br><span>begin?</span></h1>
+    <div class="by">the cosmological argument (kalam)</div>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <h2 class="ask">Has the universe always existed, or did it have a beginning?</h2>
+  </div></div>
+  <div class="cell"><div class="frame">
+    <div class="proof">
+      <div class="line"><span class="l">P1</span><p>Whatever begins to exist has a cause.</p></div>
+      <div class="line"><span class="l">P2</span><p>The universe began to exist.</p></div>
+      <div class="line so"><span class="l">∴</span><p>The universe has a cause.</p></div>
+    </div>
+  </div></div>
+  <div class="cell"><div class="frame ink">
+    <div class="kick">Takeaway</div>
+    <div class="take" style="margin-top:28px">The universe<br><span>needs a cause.</span></div>
+    <div class="sub">It began to exist, so it needs a cause outside the universe itself.</div>
+  </div></div>
+</div>
+</body></html>

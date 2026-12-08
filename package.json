@@ -1,0 +1,57 @@
+{
+  "name": "arguments-for-god",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arguments for God \u2014 high school study, teacher-led sessions",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "AFG_DEBUG=1 electron .",
+    "browse": "npx --yes live-server@1.2.2 app --port=5174 --open=/night1.html --no-css-inject --quiet",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder",
+    "icon": "electron tools/icon.js && rm -rf /tmp/afg.iconset && mkdir /tmp/afg.iconset && for s in 16 32 128 256 512; do sips -z $s $s build/icon-1024.png --out /tmp/afg.iconset/icon_${s}x${s}.png >/dev/null; sips -z $((s*2)) $((s*2)) build/icon-1024.png --out /tmp/afg.iconset/icon_${s}x${s}@2x.png >/dev/null; done && iconutil -c icns /tmp/afg.iconset -o build/icon.icns && cp build/icon-1024.png build/icon.png"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "org.jlp.arguments-for-god",
+    "productName": "Arguments for God",
+    "files": [
+      "electron/**/*",
+      "app/**/*",
+      "package.json",
+      "!**/*.map"
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "dir",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.education",
+      "identity": null,
+      "icon": "build/icon.icns"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    }
+  },
+  "author": "JLP Engineering"
+}

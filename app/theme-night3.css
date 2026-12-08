@@ -1,0 +1,84 @@
+/* ============================================================
+   Night 3 theme — black, white and red.
+   Heavy condensed capitals (Archivo), hard edges, thick rules, and a
+   serif (Source Serif 4) for examples: the human voice. Title, video
+   and takeaway are black; content screens are white.
+   Loaded after deck.css; only overrides.
+   ============================================================ */
+@font-face{ font-family:"Archivo"; font-style:normal; font-weight:400 900; font-stretch:62% 125%; font-display:block; src:url("assets/fonts/Archivo-normal-400-900.woff2") format("woff2"); }
+@font-face{ font-family:"Source Serif 4"; font-style:italic; font-weight:400 600; font-display:block; src:url("assets/fonts/SourceSerif4-italic-400-600.woff2") format("woff2"); }
+@font-face{ font-family:"Source Serif 4"; font-style:normal; font-weight:400 600; font-display:block; src:url("assets/fonts/SourceSerif4-normal-400-600.woff2") format("woff2"); }
+
+:root{
+  --paper:#ffffff; --card:#ffffff; --ink:#0a0a0a; --ink-soft:#4a4a4a; --ink-faint:#8a8a8a; --rule:#e3e3e3;
+  --blue:#0a0a0a; --sun:#e3191b; --coral:#e3191b; --coral-tint:#ffffff; --pine:#e3191b; --sky:#f1f1f1;
+  --red:#e3191b;
+  --display:"Archivo", "Arial Narrow", sans-serif; --sans:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --serif:"Source Serif 4", Georgia, serif;
+  --card-line:3px solid var(--ink);
+}
+h1.display, h1.ask, .version h3, .side-q, .arg p, .question .n, #menu li .label{ font-stretch:72%; font-weight:900; }
+h1.display{ color:var(--ink); line-height:.88; }
+h1.ask{ color:var(--ink); font-size:84px; line-height:.95; max-width:21ch; }
+h1.ask.alt{ color:var(--red); }
+.hl, h1.ask em, .sub em{ color:var(--red); }
+.sub{ font-family:var(--serif); color:var(--ink-soft); }
+.kicker{ background:none; color:var(--red); padding:0; letter-spacing:.3em; font-weight:800; font-size:18px; }
+
+/* posters: black, with a thick red rule */
+.screen.poster{ background:var(--ink); color:#fff; }
+.sun, .perf{ display:none; }
+.poster h1.display{ color:#fff; }
+.poster .hl{ color:var(--red); }
+.poster .kicker{ background:none; color:var(--red); }
+.poster .sub{ color:#cfcfcf; }
+.poster .sub em{ color:#fff; font-style:italic; }
+.screen.title{ align-items:center; text-align:center; padding-left:112px; }
+.screen.title h1{ font-size:190px; line-height:.86; }
+.screen.title .kicker{ margin-bottom:0; }
+.screen.title .byline{ color:#bdbdbd; letter-spacing:.18em; font-weight:600; font-size:22px; margin-top:0; }
+.screen.title .byline::before{ content:""; display:block; width:120px; height:10px; background:var(--red); margin:44px auto 28px; }
+.screen.poster.close h1.display{ font-size:150px; }
+
+/* cards: square, heavy outlines */
+.point, .version, .card, .question, .arg{ border-radius:0; }
+.points{ gap:0; border-top:10px solid var(--ink); }
+.point{ border:0; border-bottom:2px solid var(--rule); border-left:0; padding:24px 8px;
+  font-family:var(--serif); font-weight:400; font-size:32px; line-height:1.3; }
+.point strong{ font-family:var(--sans); font-weight:800; color:var(--ink); }
+.point em{ font-style:italic; }
+.pin{ background:var(--ink); border-radius:0; color:#fff; }
+.pin strong{ color:var(--red); }
+.version{ border:var(--card-line); }
+.version h3{ color:var(--ink); }
+.version .who{ color:var(--red); }
+.version .big{ font-family:var(--serif); font-size:34px; color:var(--ink); }
+.versions .version.ask{ background:var(--ink); }
+.versions .version.ask h3, .versions .version.ask .big{ color:#fff; }
+.versions .version.ask .who{ color:var(--red); }
+
+/* two columns: wrong in red with ✕, good in black with ✓ */
+.sides{ border-top:10px solid var(--ink); padding-top:36px; column-gap:0; row-gap:0; }
+.sides > *:nth-child(odd){ padding-right:48px; }
+.side-q{ color:var(--ink); font-size:76px; margin-bottom:16px; }
+.side-q:first-child{ color:var(--red); }
+.sides .point{ border:0; border-bottom:2px solid var(--rule); background:none; padding:16px 0; font-size:38px; }
+.sides .point::before{ content:"✓"; font-family:var(--sans); font-weight:800; margin-right:20px; }
+.sides .point.deny::before{ content:"✕"; color:var(--red); }
+.sides .point.deny{ background:none; }
+
+.arg{ border:var(--card-line); }
+.arg .lbl{ color:var(--red); font-weight:800; }
+.arg p{ color:var(--ink); }
+.arg.therefore{ background:var(--ink); border-color:var(--ink); }
+.arg.therefore .lbl{ color:var(--red); }
+.arg.therefore p{ color:#fff; }
+
+.question{ border:var(--card-line); }
+.question .n{ border-radius:0; background:var(--red); }
+.question p{ font-family:var(--serif); font-size:28px; }
+
+/* chrome */
+.arrow, #menu-btn{ border-radius:0; }
+#dots .dot.on{ background:var(--red); }
+#menu li:hover, .menu-sessions a:hover{ background:var(--sky); }
